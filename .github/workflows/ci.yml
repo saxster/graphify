@@ -3,9 +3,6 @@ name: CI
 on:
   push:
     branches: ["v1", "v2", "v3", "v4", "main"]
-  pull_request:
-    branches: ["v1", "v2", "v3", "v4", "main"]
-
 jobs:
   test:
     runs-on: ubuntu-latest
